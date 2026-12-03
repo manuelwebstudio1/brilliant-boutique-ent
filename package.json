@@ -2,6 +2,9 @@
   "name": "brilliant-boutique-enterprise",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
@@ -28,5 +31,8 @@
     "eslint-config-next": "^16.0.7",
     "tailwindcss": "^4.1.17",
     "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "three": "0.170.0"
   }
 }
